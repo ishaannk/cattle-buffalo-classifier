@@ -1,0 +1,50 @@
+
+======================================================================
+CATTLE AND BUFFALO CLASSIFICATION MODEL
+TRAINING SUMMARY
+======================================================================
+
+DATASET INFORMATION:
+  Training samples:     1395
+  Validation samples:   352
+  Total samples:        1747
+  Number of classes:    12
+  Classes:              0, 1, 10, 11, 2, 3, 4, 5, 6, 7, 8, 9
+
+MODEL CONFIGURATION:
+  Architecture:         Transfer Learning
+  Base Model:           MobileNetV2 (ImageNet weights)
+  Image Size:           224x224 pixels
+  Batch Size:           32
+  Initial Learning Rate: 0.001
+  Fine-tune Learning Rate: 0.0001
+
+TRAINING CONFIGURATION:
+  Phase 1 Epochs:       8
+  Phase 2 Epochs:       11
+  Total Epochs:         19
+  Data Augmentation:    Rotation, Shift, Zoom, Flip, Brightness
+
+FINAL PERFORMANCE METRICS:
+  Test Loss:            0.5365
+  Test Accuracy:        0.8097 (80.97%)
+  Test AUC:             0.9809
+  Test Precision:       0.8429
+  Test Recall:          0.7926
+  F1 Score (Weighted):  0.7902
+
+MODEL PARAMETERS:
+  Total Parameters:     2,626,508
+  Trainable Parameters: 1,891,852
+  Non-trainable Params: 734,656
+
+CONFUSION MATRIX:
+[[140   8   0   0   1   7   0]
+ [  3  49   0   0   2   2   0]
+ [  2   4   4   0   1   0   0]
+ [  0   1   0   0   1   0   0]
+ [  5   0   0   0  85   0   2]
+ [ 19   4   0   0   1   6   0]
+ [  0   0   0   0   4   0   1]]
+
+======================================================================

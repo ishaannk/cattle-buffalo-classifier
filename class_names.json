@@ -1,0 +1,10 @@
+{
+  "class_names": [
+    "Buffalo",
+    "Cow"
+  ],
+  "class_indices": {
+    "Buffalo": 0,
+    "Cow": 1
+  }
+}
